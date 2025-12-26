@@ -1,0 +1,42 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Лр 10 Задание 2</title>
+        <style>
+        .field
+        {
+            display: flex;         
+            flex-direction: column;
+            gap: 15px;              
+            width: 300px;      
+            margin: 20px auto;   
+        }
+
+        .button2
+        {
+            margin-top: 30px;
+            font-size: 25px;
+            border-radius: 3px;
+            text-align: center;
+        }
+
+        .error 
+        {
+            border: 2px solid red; /* подсветка ошибки */
+        }
+        </style>
+    </head>
+    <body>
+        <h1 style="text-align: center;">Форма с заполнением</h1>
+        <div class="field">
+        <input type="text" placeholder="Введите имя" id="name">
+        <input type="text" placeholder="Пароль" id="lastname">
+        </div>
+        <div class="button2">
+            <button id="submitBtn">Отправить</button>
+        </div>
+        <div id="greeting"></div>
+        <script src="jquery-3.7.1.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
